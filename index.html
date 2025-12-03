@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Job Application Form</h1>
+
+        <form id="jobForm" method="POST" action="submit.php" enctype="multipart/form-data">
+
+            <label>First Name *</label>
+            <input type="text" name="first_name" required>
+
+            <label>Last Name *</label>
+            <input type="text" name="last_name" required>
+
+            <label>Email *</label>
+            <input type="email" name="email" required>
+
+            <label>Phone *</label>
+            <input type="text" name="phone" required>
+
+            <label>Address</label>
+            <input type="text" name="address">
+
+            <label>Position Applying For *</label>
+            <input type="text" name="position" required>
+
+            <label>Education</label>
+            <input type="text" name="education">
+
+            <label>Work Experience</label>
+            <textarea name="experience"></textarea>
+
+            <label>Skills (comma separated)</label>
+            <input type="text" name="skills">
+
+            <label>Upload Resume (PDF/DOC/DOCX) *</label>
+            <input type="file" name="resume" required>
+
+            <br><br>
+            <button type="submit">Submit Application</button>
+            <button type="button" id="resetBtn" class="reset">Reset</button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
